@@ -1,37 +1,37 @@
-# 2627-3ahitm-sew-uebungen
+# 2627-3ahitm-sew-exercises
 
-Meine SEW-Übungen (Java) aus der 3AHITM, Schuljahr 2026/27.
+My SEW (Software Development) exercises in Java from class 3AHITM, school year 2026/27.
 
-## Aufbau
+## Structure
 
-Jede Übung hat ihren eigenen Ordner:
+Every exercise has its own folder:
 
 ```
-0X-uebung/
-├── angabe/          Angabe (PDF) + unit-tests.zip (die Tests zur Angabe)
-├── data/            CSV-Dateien, die die Übung einliest
-└── loesung.zip      Meine komplette Lösung (src + test + data)
+0X-exercise/
+├── assignment/      Assignment (PDF) + unit-tests.zip (the tests for the assignment)
+├── data/            CSV files the exercise reads
+└── solution.zip     My complete solution (src + test + data)
 ```
 
-| # | Übung | Angabe |
-|---|-------|--------|
+| # | Exercise | Assignment |
+|---|----------|------------|
 | 01 | [Hashed Zoo](01-hashed-zoo) | AssignmentHashedZoo.pdf |
 | 02 | [Billa++ / Billa+++](02-billa-plus-plus) | AssignmentBillaPlusPlus.pdf, AssignmentBillaPlusPlusPlus.pdf |
-| 03 | [School Library](03-school-library) | ExamSchoolLibrary.pdf, klassendiagramm.png |
-| 04 | [News Agency](04-news-agency) | nur Unit-Tests (kein PDF) |
+| 03 | [School Library](03-school-library) | ExamSchoolLibrary.pdf, class-diagram.png |
+| 04 | [News Agency](04-news-agency) | unit tests only (no PDF) |
 | 05 | [Facility Management](05-facility-management) | AssignmentFacilityManagement.pdf |
 | 06 | [Sports Events](06-sports-events) | AssignmentSportsEvents.pdf |
 
-## Selbst probieren
+## Try it yourself
 
-1. Angabe in `angabe/` lesen
-2. `angabe/unit-tests.zip` entpacken und die Tests grün bekommen
+1. Read the assignment in `assignment/`
+2. Unzip `assignment/unit-tests.zip` and make the tests pass
 
-## Lösung anschauen
+## View the solution
 
-1. `loesung.zip` herunterladen und entpacken
-2. Den entpackten Ordner in **IntelliJ IDEA** öffnen
-3. `src` als Sources Root, `test` als Test Sources Root markieren, JUnit 5 hinzufügen
-4. Tests ausführen (Working Directory = Projektordner, damit `data/...` gefunden wird)
+1. Download and unzip `solution.zip`
+2. Open the unzipped folder in **IntelliJ IDEA**
+3. Mark `src` as Sources Root and `test` as Test Sources Root, add JUnit 5
+4. Run the tests (working directory = project folder, so `data/...` is found)
 
-> Die Lösungen sind gezippt, damit GitHub das Repo nicht als reines Java-Projekt zählt.
+> The solutions are zipped so GitHub does not count this repo as a pure Java project.
