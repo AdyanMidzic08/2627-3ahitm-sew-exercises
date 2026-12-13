@@ -4,34 +4,28 @@ My SEW (Software Development) exercises in Java from class 3AHITM, school year 2
 
 ## Structure
 
-Every exercise has its own folder:
-
 ```
-0X-exercise/
-├── assignment/      Assignment (PDF) + unit-tests.zip (the tests for the assignment)
-├── data/            CSV files the exercise reads
-└── solution.zip     My complete solution (src + test + data)
+assignments/     Assignment PDFs, one folder per exercise
+data/            CSV files the exercises read, one folder per exercise
+logs/            Log output of the School Library exercise
+src/htl/         My solutions (Java), one package per exercise
+unit-tests.zip   All unit tests (JUnit 5), unzip to get the test/ folder
 ```
 
-| # | Exercise | Assignment |
-|---|----------|------------|
-| 01 | [Hashed Zoo](01-hashed-zoo) | AssignmentHashedZoo.pdf |
-| 02 | [Billa++ / Billa+++](02-billa-plus-plus) | AssignmentBillaPlusPlus.pdf, AssignmentBillaPlusPlusPlus.pdf |
-| 03 | [School Library](03-school-library) | ExamSchoolLibrary.pdf, class-diagram.png |
-| 04 | [News Agency](04-news-agency) | unit tests only (no PDF) |
-| 05 | [Facility Management](05-facility-management) | AssignmentFacilityManagement.pdf |
-| 06 | [Sports Events](06-sports-events) | AssignmentSportsEvents.pdf |
+| # | Exercise | Package | Assignment |
+|---|----------|---------|------------|
+| 01 | Hashed Zoo | `htl.HashedZoo` | AssignmentHashedZoo.pdf |
+| 02 | Billa++ / Billa+++ | `htl.Billa` | AssignmentBillaPlusPlus.pdf, AssignmentBillaPlusPlusPlus.pdf |
+| 03 | School Library | `htl.library` | ExamSchoolLibrary.pdf, class-diagram.png |
+| 04 | News Agency | `htl.news` | unit tests only (no PDF) |
+| 05 | Facility Management | `htl.facilitymgt` | AssignmentFacilityManagement.pdf |
+| 06 | Sports Events | `htl.sports` | AssignmentSportsEvents.pdf |
 
-## Try it yourself
+## Run the tests
 
-1. Read the assignment in `assignment/`
-2. Unzip `assignment/unit-tests.zip` and make the tests pass
-
-## View the solution
-
-1. Download and unzip `solution.zip`
-2. Open the unzipped folder in **IntelliJ IDEA**
+1. Clone the repo and unzip `unit-tests.zip` in the project root (creates `test/`)
+2. Open the project in **IntelliJ IDEA**
 3. Mark `src` as Sources Root and `test` as Test Sources Root, add JUnit 5
-4. Run the tests (working directory = project folder, so `data/...` is found)
+4. Run the tests with the project root as working directory, so `data/...` is found
 
-> The solutions are zipped so GitHub does not count this repo as a pure Java project.
+> The unit tests are zipped so GitHub does not count this repo as a pure Java project.
